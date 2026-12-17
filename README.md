@@ -4,9 +4,20 @@ This repository is the home for project requests and working conventions. Each n
 
 ## Starting a project
 
-Describe the product goal, intended users, required pages and features, design preferences, technology constraints, and deployment target. Include any assets or brand requirements. We will clarify unresolved choices before creating a repository or choosing a stack.
+Use this template when describing a new project:
 
-For each new project, confirm whether its repository should be private or public and whether it should start empty or with a README. Unless you request public visibility, new repositories are private by default.
+```text
+Project name:
+Goal and intended users:
+Pages and key features:
+Design preferences or reference assets:
+Technology constraints (or no preference):
+Deployment target (or undecided):
+Repository visibility: private (default) or public
+Initial repository: empty or with a README
+```
+
+We will clarify unresolved choices before creating a repository or choosing a stack. Unless you request public visibility, new repositories are private by default.
 
 ## Working and saving changes
 
